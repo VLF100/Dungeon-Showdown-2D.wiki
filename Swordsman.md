@@ -1,0 +1,2 @@
+This character is oriented towards close-range combat. His weapon is a sword and must be in front of the enemy to be able to hit it.
+Because he has to get close to fight it has the largest pool of health points.
