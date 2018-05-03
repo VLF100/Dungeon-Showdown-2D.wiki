@@ -8,3 +8,9 @@
 * [Title Screen]
 * [Character Select]
 * [Level Select](https://github.com/Valkyrio100/Dungeon-Showdown-2D/wiki/Level-Select-Menu)
+## [Battle]
+* [User Interface]
+* [Turns and actions]
+* [Health Points (HP)]
+* [Skills and Skill Points (SP)]
+* [Win and defeat]
